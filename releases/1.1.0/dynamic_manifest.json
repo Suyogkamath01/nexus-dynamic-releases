@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "update_id": "phase-15-dynamic-test-1-1",
-  "update_version": "1.1.1",
+  "update_version": "1.1.0",
   "minimum_core_version": "1.0.0",
-  "title": "Nexus Dynamic Content 1.1.1",
+  "title": "Nexus Dynamic Content 1.1",
   "release_notes": [
     {
       "title": "Release notes",
