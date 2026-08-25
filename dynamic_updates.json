@@ -1,30 +1,56 @@
 {
   "updates": [
     {
-      "schema_version": 1,
-      "update_id": "phase-15-dynamic-test-1-1",
-      "update_version": "1.1.0",
       "minimum_core_version": "1.0.0",
-      "title": "Nexus Dynamic Content 1.1.0",
+      "package_sha256": "c6dcf4d4b8fad965fd51fec7a6c4cd0c20f1bb845af0abeb8ddc9e010fab6b75",
+      "package_size_bytes": 646,
+      "package_url": "https://suyogkamath01.github.io/nexus-dynamic-releases/releases/1.1.0/Nexus-dynamic-1.1.0.zip",
+      "published_at": "2026-08-25T12:52:31.131367Z",
       "release_notes": [
         {
-          "title": "Release notes",
-          "body": "- Added a harmless data-only announcement for the Phase 15 dynamic-update verification.\n- No executable code, Flutter code, native code, or user content is included.\n"
+          "body": "- Added a harmless data-only announcement for the Phase 15 dynamic-update verification.\n- No executable code, Flutter code, native code, or user content is included.\n",
+          "title": "Release notes"
         }
       ],
-      "published_at": "2026-08-25T12:52:31.131367Z",
-      "package_size_bytes": 646,
-      "package_sha256": "c6dcf4d4b8fad965fd51fec7a6c4cd0c20f1bb845af0abeb8ddc9e010fab6b75",
-      "package_url": "https://suyogkamath01.github.io/nexus-dynamic-releases/releases/1.1.0/Nexus-dynamic-1.1.0.zip",
       "required": false,
       "resources": [
         {
           "path": "resources/announcements/phase-15-test.json",
-          "type": "announcement",
+          "sha256": "ace655157f53688b2bff59bfcf38dd3e1d174af674e469b6795bbef6653e1fbf",
           "size_bytes": 193,
-          "sha256": "ace655157f53688b2bff59bfcf38dd3e1d174af674e469b6795bbef6653e1fbf"
+          "type": "announcement"
         }
-      ]
+      ],
+      "schema_version": 1,
+      "title": "Nexus Dynamic Content 1.1.0",
+      "update_id": "phase-15-dynamic-test-1-1",
+      "update_version": "1.1.0"
+    },
+    {
+      "minimum_core_version": "1.0.0",
+      "package_sha256": "b7dcb5b6ac437c42f674e73769dbe12bce554bd14b3684f90c2d4a11b6a6605e",
+      "package_size_bytes": 607,
+      "package_url": "https://suyogkamath01.github.io/nexus-dynamic-releases/releases/1.1.1/Nexus-dynamic-1.1.1.zip",
+      "published_at": "2026-08-25T14:56:59.818690Z",
+      "release_notes": [
+        {
+          "body": "Added a dismissible Nexus Tip card on Home.\n\nThe tip is delivered as validated dynamic content, can be dismissed locally,\nand will appear again when a newer dynamic content version provides a new tip.\n",
+          "title": "Release notes"
+        }
+      ],
+      "required": false,
+      "resources": [
+        {
+          "path": "resources/announcements/nexus-tip.json",
+          "sha256": "a507cb24095c5218c312c96b12c060965d9e6368e64a5c20ebe07e9016c54e35",
+          "size_bytes": 146,
+          "type": "announcement"
+        }
+      ],
+      "schema_version": 1,
+      "title": "Nexus Dynamic Content 1.1.1",
+      "update_id": "home-tip-1-1-1",
+      "update_version": "1.1.1"
     }
   ]
 }
